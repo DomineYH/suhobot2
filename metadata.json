@@ -1,0 +1,6 @@
+{
+  "name": "공정한 캠프 예약 AI 에이전트 만들기",
+  "description": "12~14세 학생 대상 AI 윤리 캠프를 위한 교육용 웹앱. 공정성, 개인정보 보호, 투명성, 사람 확인 원칙을 반영하여 올바른 예약 에이전트를 설계하고 테스트합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
